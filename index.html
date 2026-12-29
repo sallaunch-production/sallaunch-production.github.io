@@ -277,6 +277,29 @@
           height: 300px !important;
         }
       }
+
+      .pdf-preview {
+        display: block;
+        overflow: hidden;
+        background: #e9edf2;
+      }
+      .pdf-frame {
+        display: block;
+        width: 100%;
+        aspect-ratio: 297 / 210; /* A4 landscape */
+        border: 0;
+        pointer-events: none; /* klik membuka PDF */
+      }
+
+      .pdf-preview:has(.pdf-cert) {
+        aspect-ratio: 297 / 210;
+      }
+      .pdf-frame.pdf-cert {
+        width: 200%;
+        height: 200%;
+        aspect-ratio: auto;
+        margin-left: -50%;
+      }
     </style>
   </head>
   <body
@@ -2320,23 +2343,32 @@
               </div>
             </div>
           </div>
+
+          <!-- CCNA -->
           <div class="col-12 col-sm-6 col-md-4">
             <div class="card border-0 shadow-sm h-100 overflow-hidden">
               <a
                 href="assets/img/certification/MuhammadFaizal-UMB CCNA RS-1 IT-certificate.pdf"
                 target="_blank"
-                ><img
-                  src="assets/img/certification/MuhammadFaizal-UMB CCNA RS-1 IT-certificate.pdf"
-                  class="course-img"
-                  alt="PHP Udemy"
-              /></a>
+                rel="noopener noreferrer"
+                class="pdf-preview"
+                aria-label="Open CCNA Certificate PDF"
+              >
+                <iframe
+                  src="assets/img/certification/MuhammadFaizal-UMB CCNA RS-1 IT-certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+                  class="pdf-frame"
+                  title="CCNA Certificate Preview"
+                ></iframe>
+              </a>
+
               <div class="card-body">
                 <h6 class="fw-bold mb-1">CCNA</h6>
-                <small class="text-danger fw-semibold">CISCO</small
-                ><small class="text-muted"> / 26 Aug 2022</small>
+                <small class="text-danger fw-semibold">CISCO</small>
+                <small class="text-muted"> / 26 Aug 2022</small>
               </div>
             </div>
           </div>
+
           <div class="col-12 col-sm-6 col-md-4">
             <div class="card border-0 shadow-sm h-100 overflow-hidden">
               <a href="assets/img/certification/GMF.png" target="_blank"
@@ -2395,40 +2427,59 @@
             ></div>
           </div>
         </div>
+
         <div class="row g-4">
+          <!-- Educational Transcript -->
           <div class="col-12 col-sm-6 col-md-4">
             <div class="card border-0 shadow-sm h-100 overflow-hidden">
               <a
                 href="assets/img/credentials/Educational Transcript.pdf"
                 target="_blank"
-                ><img
-                  src="assets/img/credentials/Educational Transcript.pdf"
-                  class="course-img"
-                  alt="Educational Transcript"
-              /></a>
+                rel="noopener noreferrer"
+                class="pdf-preview"
+                aria-label="Open Educational Transcript PDF"
+              >
+                <iframe
+                  src="assets/img/credentials/Educational Transcript.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+                  class="pdf-frame"
+                  title="Educational Transcript Preview"
+                  loading="lazy"
+                ></iframe>
+              </a>
+
               <div class="card-body">
                 <h6 class="fw-bold mb-1">Educational Transcript</h6>
                 <small class="text-danger fw-semibold"
                   >Mercu Buana University</small
-                ><small class="text-muted"> / 17 Oct 2025</small>
+                >
+                <small class="text-muted"> / 17 Oct 2025</small>
               </div>
             </div>
           </div>
+
+          <!-- Educational Certificate -->
           <div class="col-12 col-sm-6 col-md-4">
             <div class="card border-0 shadow-sm h-100 overflow-hidden">
               <a
                 href="assets/img/credentials/Educational Certificate.pdf"
                 target="_blank"
-                ><img
-                  src="assets/img/credentials/Educational Certificate.pdf"
-                  class="course-img"
-                  alt="Educational Certificate"
-              /></a>
+                rel="noopener noreferrer"
+                class="pdf-preview"
+                aria-label="Open Educational Certificate PDF"
+              >
+                <iframe
+                  src="assets/img/credentials/Educational Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit"
+                  class="pdf-frame pdf-cert"
+                  title="Educational Certificate Preview"
+                ></iframe>
+              </a>
+
               <div class="card-body">
                 <h6 class="fw-bold mb-1">Educational Certificate</h6>
                 <small class="text-danger fw-semibold"
                   >Mercu Buana University</small
-                ><small class="text-muted"> / 17 Oct 2025</small>
+                >
+                <small class="text-muted"> / 17 Oct 2025</small>
               </div>
             </div>
           </div>
